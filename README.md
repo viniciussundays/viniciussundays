@@ -1,39 +1,27 @@
-# Vinicius Domingos
+# Vinicius Domingos · Analista de QA
 
-Analista de QA com quatro anos de experiência em qualidade de software e três anos anteriores em suporte técnico. Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas no IFRS Campus Restinga.
+Tenho quatro anos de experiência em qualidade de software e três anos anteriores em suporte técnico. Planejo e executo testes funcionais, exploratórios e de regressão em aplicações web, mobile e desktop. Investigo falhas, documento evidências e acompanho defeitos. Busco uma oportunidade remota como **QA Pleno**.
 
-Trabalho com investigação de falhas, planejamento e execução de testes, documentação de evidências e acompanhamento de defeitos. Busco oportunidades remotas em QA e suporte técnico no Brasil.
+## Projetos em destaque
 
-## Competências
+### SauceDemo · Estratégia de testes e automação com Playwright
 
-- **QA manual:** testes funcionais, regressão, testes exploratórios e validação de aplicações web, mobile e desktop.
-- **APIs e dados:** Postman, Swagger, SQL Server e PostgreSQL.
-- **Gestão e colaboração:** Jira, TFS, Trello, Git e GitHub.
-- **Automação:** atuação profissional pontual com Playwright e aprofundamento em projetos independentes com Playwright, Cypress e Robot Framework.
+Projeto independente em Playwright e TypeScript. A suíte cobre oito cenários de ponta a ponta em login, carrinho, checkout e ordenação de produtos. Também inclui quatro testes de API em um serviço separado, o JSONPlaceholder. O repositório reúne matriz de riscos, casos de teste e execuções no GitHub Actions.
 
-## Projeto em destaque
+[Ver projeto](https://github.com/viniciussundays/playwright-saucedemo-tests) · [Ler a estratégia de testes](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/estrategia-de-testes.md) · [Ver execuções](https://github.com/viniciussundays/playwright-saucedemo-tests/actions)
 
-### [Playwright SauceDemo — testes E2E e de API](https://github.com/viniciussundays/playwright-saucedemo-tests)
+### Gerenciador de Tarefas do IFRS · Testes de persistência com pytest
 
-Projeto independente com Playwright e TypeScript, Page Object Model e execução de testes pelo GitHub Actions.
+Trabalho em grupo de Programação I em que minha contribuição foi a persistência em JSON. A versão de estudo de QA inclui testes para arquivo ausente ou inválido, gravação e leitura de dados com acentuação. A suíte usa arquivos temporários para isolar os cenários, e o workflow configura execuções para Linux e Windows com relatórios de testes e cobertura.
 
-- Oito cenários E2E para login, carrinho, checkout e ordenação de produtos.
-- Quatro testes de API em JSONPlaceholder, independentes do SauceDemo.
-- Estratégia de testes, matriz de riscos, casos de teste e limitações conhecidas.
-- Roteiro exploratório e exemplo de relatório de bug identificados como materiais de estudo, sem apresentá-los como defeitos confirmados.
+[Ver o projeto e a estratégia de testes](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/tree/estudo/ci-cd)
 
-[Ver estratégia de testes](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/estrategia-de-testes.md) · [Ver execuções no Actions](https://github.com/viniciussundays/playwright-saucedemo-tests/actions)
+## Ferramentas e formação
 
-## Projeto acadêmico
+- **APIs e dados** · Postman, Swagger, SQL Server e PostgreSQL
+- **Gestão de defeitos e colaboração** · Jira, TFS, Trello, Git e GitHub
+- **Automação** · Experiência profissional pontual com Playwright e prática independente com Playwright, Cypress e Robot Framework
+- **Formação** · Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas no IFRS Campus Restinga
+- **Cursos complementares** · Gestão de testes, Gherkin e fundamentos de testes de software pela Qazando
 
-[Gerenciador de tarefas do IFRS](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-): trabalho em grupo de Programação I, com Python e persistência em JSON. Minha frente no trabalho é a persistência dos dados. O repositório apresenta a evolução acadêmica do projeto.
-
-## Cursos complementares
-
-- Ferramentas de Gestão de Testes — Qazando, agosto de 2026.
-- Como utilizar o Gherkin da forma correta — Qazando, 5 horas, julho de 2026.
-- Conceitos de Testes de Software — Qazando, 10 horas, julho de 2026.
-
-## Contato profissional
-
-[LinkedIn](https://www.linkedin.com/in/vinicius-domingos-b42051155/)
+[LinkedIn de Vinicius Domingos](https://www.linkedin.com/in/vinicius-domingos-b42051155/)
