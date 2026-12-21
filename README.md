@@ -10,11 +10,15 @@ Projeto independente em Playwright e TypeScript. A suíte cobre oito cenários d
 
 [Ver projeto](https://github.com/viniciussundays/playwright-saucedemo-tests) · [Ler a estratégia de testes](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/estrategia-de-testes.md) · [Ver execuções](https://github.com/viniciussundays/playwright-saucedemo-tests/actions)
 
+[Cenários BDD em Gherkin para carrinho e checkout](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/bdd/README.md) · [Exercício independente de SQL para QA com PostgreSQL](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/sql/README.md)
+
 ### Gerenciador de Tarefas do IFRS · Testes de persistência com pytest
 
 Trabalho em grupo de Programação I em que minha contribuição foi a persistência em JSON. A versão de estudo de QA inclui testes para arquivo ausente ou inválido, gravação e leitura de dados com acentuação. A suíte usa arquivos temporários para isolar os cenários, e o workflow configura execuções para Linux e Windows com relatórios de testes e cobertura.
 
 [Ver o projeto e a estratégia de testes](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/tree/estudo/ci-cd)
+
+[Estudo de caso sobre cobertura de testes e persistência em JSON](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/blob/estudo/ci-cd/docs/estudo-cobertura.md)
 
 ## Ferramentas e formação
 
