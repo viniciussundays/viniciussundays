@@ -2,6 +2,10 @@
 
 Tenho quatro anos de experiência em qualidade de software e três anos anteriores em suporte técnico. Planejo e executo testes funcionais, exploratórios e de regressão em aplicações web, mobile e desktop. Investigo falhas, documento evidências e acompanho defeitos. Busco uma oportunidade remota como **QA Pleno**.
 
+## Estudo de caso profissional
+
+[Pagamento duplicado: investigação e reteste](docs/casos-de-qa/pagamento-duplicado.md) — relato anonimizado de uma investigação em um fluxo financeiro, com testes de interface, reteste de API e validação de dados com SQL.
+
 ## Projetos em destaque
 
 ### SauceDemo · Estratégia de testes e automação com Playwright
