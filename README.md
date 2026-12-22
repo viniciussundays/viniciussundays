@@ -10,11 +10,13 @@ Tenho quatro anos de experiência em qualidade de software e três anos anterior
 
 ### SauceDemo · Estratégia de testes e automação com Playwright
 
-Projeto independente em Playwright e TypeScript. A suíte cobre oito cenários de ponta a ponta em login, carrinho, checkout e ordenação de produtos. Também inclui quatro testes de API em um serviço separado, o JSONPlaceholder. O repositório reúne matriz de riscos, casos de teste e execuções no GitHub Actions.
+Projeto independente em Playwright e TypeScript. A suíte cobre nove cenários de ponta a ponta em login, carrinho, checkout e ordenação de produtos. Também inclui quatro testes de API em um serviço separado, o JSONPlaceholder. O repositório reúne matriz de riscos, casos de teste e execuções no GitHub Actions.
 
 [Ver projeto](https://github.com/viniciussundays/playwright-saucedemo-tests) · [Ler a estratégia de testes](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/estrategia-de-testes.md) · [Ver execuções](https://github.com/viniciussundays/playwright-saucedemo-tests/actions)
 
 [Cenários BDD em Gherkin para carrinho e checkout](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/bdd/README.md) · [Exercício independente de SQL para QA com PostgreSQL](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/sql/README.md)
+
+[Postman e Newman · regra de total e persistência em SQLite em uma API local independente](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/README.md)
 
 ### Gerenciador de Tarefas do IFRS · Testes de persistência com pytest
 
