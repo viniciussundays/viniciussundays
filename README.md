@@ -1,6 +1,6 @@
 # Vinicius Domingos · Analista de QA
 
-Tenho quatro anos de experiência em qualidade de software e três anos anteriores em suporte técnico. Planejo e executo testes funcionais, exploratórios e de regressão em aplicações web, mobile e desktop. Investigo falhas, documento evidências e acompanho defeitos. Busco uma oportunidade remota como **QA Pleno**.
+Tenho quatro anos de experiência em qualidade de software e três anos anteriores em suporte técnico. Planejo e executo testes funcionais, exploratórios e de regressão em aplicações web, mobile e desktop. Investigo falhas, documento evidências e acompanho defeitos. Busco uma oportunidade como **QA Pleno**, remota no Brasil ou híbrida/presencial em Porto Alegre e região metropolitana.
 
 ## Estudo de caso profissional
 
@@ -17,6 +17,8 @@ Projeto independente em Playwright e TypeScript. A suíte cobre nove cenários d
 [Cenários BDD em Gherkin para carrinho e checkout](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/bdd/README.md) · [Exercício independente de SQL para QA com PostgreSQL](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/sql/README.md)
 
 [Postman e Newman · regra de total e persistência em SQLite em uma API local independente](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/README.md)
+
+[Matriz de testes da API de pedidos](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/matriz.md): 10 casos, 20 requisições e 60 verificações sem falhas com Postman CLI, incluindo partição de equivalência, valores-limite e tabela de decisão. A persistência dos registros foi conferida separadamente no SQLite. [Execução no GitHub Actions](https://github.com/viniciussundays/playwright-saucedemo-tests/actions/runs/51178673633).
 
 ### Gerenciador de Tarefas do IFRS · Testes de persistência com pytest
 
