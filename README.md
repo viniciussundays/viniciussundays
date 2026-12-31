@@ -24,7 +24,9 @@ Projeto independente em Playwright e TypeScript. A suíte cobre nove cenários d
 
 Trabalho em grupo de Programação I em que minha contribuição foi a persistência em JSON. A versão de estudo de QA inclui testes para arquivo ausente ou inválido, gravação e leitura de dados com acentuação. A suíte usa arquivos temporários para isolar os cenários, e o workflow configura execuções para Linux e Windows com relatórios de testes e cobertura.
 
-[Ver o projeto e a estratégia de testes](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/tree/estudo/ci-cd)
+[Branch de demonstração de QA](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/tree/portfolio/ci-validado): 71 testes aprovados em Windows e Linux, com 99,09% de cobertura de linhas do código medido (gate de 95%). [Execução verificada no GitHub Actions](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/actions/runs/52973262673). A extensão foi preparada com auxílio de IA; a branch experimental de 100% e o trabalho de grupo original permanecem preservados.
+
+[Ver a branch de estudo original](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/tree/estudo/ci-cd)
 
 [Estudo de caso sobre cobertura de testes e persistência em JSON](https://github.com/viniciussundays/Gerenciador-de-tarefas-IFRS-/blob/estudo/ci-cd/docs/estudo-cobertura.md)
 
