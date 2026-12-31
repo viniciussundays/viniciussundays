@@ -10,7 +10,7 @@ Tenho quatro anos de experiência em qualidade de software e três anos anterior
 
 ### SauceDemo · Estratégia de testes e automação com Playwright
 
-Projeto independente em Playwright e TypeScript. A suíte cobre nove cenários de ponta a ponta em login, carrinho, checkout e ordenação de produtos. Também inclui quatro testes de API em um serviço separado, o JSONPlaceholder. O repositório reúne matriz de riscos, casos de teste e execuções no GitHub Actions.
+Projeto independente em Playwright e TypeScript. A suíte cobre doze cenários de ponta a ponta em login, carrinho, checkout (incluindo campos obrigatórios e recuperação de erros) e ordenação de produtos. Também inclui quatro testes de API em um serviço separado, o JSONPlaceholder. O repositório reúne matriz de riscos, casos de teste e execuções no GitHub Actions.
 
 [Ver projeto](https://github.com/viniciussundays/playwright-saucedemo-tests) · [Ler a estratégia de testes](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/estrategia-de-testes.md) · [Ver execuções](https://github.com/viniciussundays/playwright-saucedemo-tests/actions)
 
@@ -19,6 +19,8 @@ Projeto independente em Playwright e TypeScript. A suíte cobre nove cenários d
 [Postman e Newman · regra de total e persistência em SQLite em uma API local independente](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/README.md)
 
 [Matriz de testes da API de pedidos](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/matriz.md): 10 casos, 20 requisições e 60 verificações sem falhas com Postman CLI, incluindo partição de equivalência, valores-limite e tabela de decisão. A persistência dos registros foi conferida separadamente no SQLite. [Execução no GitHub Actions](https://github.com/viniciussundays/playwright-saucedemo-tests/actions/runs/51178673633).
+
+[Duplicidade, contrato e desempenho da API local](https://github.com/viniciussundays/playwright-saucedemo-tests/blob/main/docs/api-pedidos/qualidade.md): dois testes HTTP aprovados, preservação dos dados após reenvio de referência, validação de respostas por JSON Schema, e smoke de desempenho com k6 (60 requisições, 120 verificações, zero falhas HTTP). A conferência independente do SQLite encontrou 30 registros íntegros no teste de desempenho. [Execução de API e k6](https://github.com/viniciussundays/playwright-saucedemo-tests/actions/runs/52973302749) · [Execução Playwright: 16 testes aprovados](https://github.com/viniciussundays/playwright-saucedemo-tests/actions/runs/52973302634). Extensão de estudo assistida por IA; o desempenho medido é local e não representa SLA de produção.
 
 ### Gerenciador de Tarefas do IFRS · Testes de persistência com pytest
 
